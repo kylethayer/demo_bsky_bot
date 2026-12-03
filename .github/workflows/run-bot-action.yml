@@ -1,0 +1,13 @@
+name: Run Bluesky Bot
+run-name: ${{ github.actor }} running the bluesky bot 🚀
+on:
+  schedule:
+    - cron: '0 9 * * *'
+jobs:
+  Explore-GitHub-Actions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v6
+      - run: pip install atproto
+      - run: python bot.py
