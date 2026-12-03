@@ -3,6 +3,7 @@ run-name: ${{ github.actor }} running the bluesky bot 🚀
 on:
   schedule:
     - cron: '0 9 * * *'
+      timezone: "America/Los_Angeles"
 jobs:
   Explore-GitHub-Actions:
     runs-on: ubuntu-latest
