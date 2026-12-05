@@ -2,7 +2,7 @@ name: Run Bluesky Bot
 run-name: ${{ github.actor }} running the bluesky bot 🚀
 on:
   schedule:
-    - cron: '0 9 * * *'
+    - cron: '0 0 31 2 *'
       timezone: "America/Los_Angeles"
 jobs:
   Explore-GitHub-Actions:
